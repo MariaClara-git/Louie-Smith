@@ -1,0 +1,361 @@
+/* ==========================================================================
+   RESET E ESTRUTURA BASE
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    height: 100vh;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.container-principal {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+/* ==========================================================================
+   SIDEBAR FIXA À ESQUERDA
+   ========================================================================== */
+.sidebar {
+    width: 25%;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 40px 20px;
+    border-right: 1px solid #eee;
+}
+
+.perfil-topo {
+    text-align: center;
+}
+
+.foto-perfil img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.perfil-topo h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.menu-navegacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.menu-navegacao a {
+    text-decoration: none;
+    color: #777;
+    font-size: 0.85rem;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.menu-navegacao a:hover, 
+.menu-navegacao a.active {
+    color: #000;
+    font-weight: 700;
+    border-bottom: 1px solid #000;
+}
+
+.newsletter {
+    width: 80%;
+    text-align: center;
+}
+
+.newsletter label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.input-grupo {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.input-grupo input {
+    border: none;
+    background: transparent;
+    font-size: 0.75rem;
+    width: 100%;
+    outline: none;
+}
+
+.input-grupo button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #777;
+}
+
+/* ==========================================================================
+   CONTEÚDO DA HOME (BANNER CENTRAL + TEXTO DA DIREITA)
+   ========================================================================== */
+.banner-central {
+    width: 40%;
+    background: url('author.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+
+.carrossel-indicadores {
+    display: flex;
+    gap: 8px;
+}
+
+.bola {
+    width: 8px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.bola.ativa {
+    background-color: #fff;
+}
+
+.conteudo-direita {
+    width: 35%;
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+    background-color: #fff;
+}
+
+.texto-apresentacao {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.saudacao {
+    color: #bbb;
+    font-size: 1.5rem;
+    margin-bottom: -15px;
+}
+
+.texto-apresentacao h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.texto-apresentacao h1 span {
+    color: #ddd; 
+}
+
+.texto-apresentacao h2 {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-top: -15px;
+    color: #555;
+}
+
+.biografia {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #777;
+}
+
+.assinatura {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: #333;
+    margin-top: 10px;
+}
+
+.redes-sociais {
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.redes-sociais a {
+    text-decoration: none;
+    color: #666;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+    margin-right: 3%;
+}
+
+.redes-sociais a:hover {
+    color: #000;
+}
+
+/* ==========================================================================
+   ÁREA ROLÁVEL DIREITA (PARA PÁGINAS COM INSTAGRAM/FOOTER)
+   ========================================================================== */
+.conteudo-rolavel {
+    width: 75%; 
+    display: flex;
+    flex-direction: column; 
+    height: 100vh;
+    overflow-y: auto; 
+}
+
+/* ==========================================================================
+   SEÇÃO INSTAGRAM
+   ========================================================================== */
+.secao-instagram {
+    background-color: #fff;
+    padding: 60px 40px;
+    text-align: center;
+    width: 100%;
+}
+
+.secao-instagram h3 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.grid-instagram {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.insta-item {
+    flex: 1; 
+}
+
+.insta-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Mantém as fotos do Instagram quadradas */
+    object-fit: cover;
+    display: block;
+}
+
+/* ==========================================================================
+   RODAPÉ ESCURO PADRONIZADO (UNIFICADO)
+   ========================================================================== */
+.footer {
+    background-color: #1a1a1a; /* Cor exata escura das outras páginas */
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 80px 45px 40px 45px;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: auto; 
+    width: 100%;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer h4 {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+/* Grid de fotos 3x2 do rodapé */
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    max-width: 240px;
+}
+
+.fotos img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+/* Listas de Arquivos e Contatos */
+.lista-arquivos, .lista-contatos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-arquivos li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #999999;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 8px;
+}
+
+.lista-arquivos .qtd {
+    color: #cfba9b; /* Tom bege nos números do arquivo */
+}
+
+.lista-contatos li {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #999999;
+}
+
+.icone-contato {
+    color: #cfba9b; /* Ícones em tom bege */
+    margin-top: 4px;
+}
+
+.lista-contatos p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Linha do Copyright */
+.copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 40px;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #666666;
+}
+
+.copyright i {
+    color: #cfba9b;
+}
+
+/* ==========================================================================
+   ÍCONES MÍDIA SOCIAL (FALLBACKS)
+   ========================================================================== */
+.tw { content: url("/twitter.png"); }
+.fc { content: url("/facebook-app-symbol.png"); }
+.is { content: url("/instagram.png"); }

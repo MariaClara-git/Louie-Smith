@@ -1,0 +1,343 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    height: 100vh;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.container-principal {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+
+.sidebar {
+    width: 25%;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 40px 20px;
+    border-right: 1px solid #eee;
+}
+
+.perfil-topo {
+    text-align: center;
+}
+
+.foto-perfil img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.perfil-topo h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.menu-navegacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.menu-navegacao a {
+    text-decoration: none;
+    color: #777;
+    font-size: 0.85rem;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.menu-navegacao a:hover, 
+.menu-navegacao a.active {
+    color: #000;
+    font-weight: 700;
+    border-bottom: 1px solid #000;
+}
+
+.newsletter {
+    width: 80%;
+    text-align: center;
+}
+
+.newsletter label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.input-grupo {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.input-grupo input {
+    border: none;
+    background: transparent;
+    font-size: 0.75rem;
+    width: 100%;
+    outline: none;
+}
+
+.input-grupo button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #777;
+}
+
+
+.banner-central {
+    width: 40%;
+ 
+    background: url('author.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+
+
+.carrossel-indicadores {
+    display: flex;
+    gap: 8px;
+}
+
+.bola {
+    width: 8px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.bola.ativa {
+    background-color: #fff;
+}
+
+
+.conteudo-direita {
+    width: 35%;
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+    background-color: #fff;
+}
+
+.texto-apresentacao {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.saudacao {
+    color: #bbb;
+    font-size: 1.5rem;
+    margin-bottom: -15px;
+}
+
+.texto-apresentacao h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.texto-apresentacao h1 span {
+    color: #ddd; 
+}
+
+.texto-apresentacao h2 {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-top: -15px;
+    color: #555;
+}
+
+.biografia {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #777;
+}
+
+
+.assinatura {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: #333;
+    margin-top: 10px;
+}
+
+
+.redes-sociais {
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.redes-sociais a {
+    text-decoration: none;
+    color: #666;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+    margin-right: 3%;
+}
+
+.redes-sociais a:hover {
+    color: #000;
+}
+
+   .conteudo-rolavel {
+    width: 75%; 
+    display: flex;
+    flex-direction: column; 
+    height: 100vh;
+    overflow-y: auto; 
+   }
+.secao-instagram {
+    background-color: #fff;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.secao-instagram h3 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+    color: #333;
+}
+.grid-instagram {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.insta-item {
+    flex: 1; 
+}
+
+.insta-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+
+.rodape-principal {
+    background-color: #222222;
+    color: #999999;
+    padding: 70px 60px 40px 60px;
+    margin-top: auto; 
+}
+
+
+.colunas-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.col-footer {
+    flex: 1;
+}
+
+.col-footer h4 {
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+
+.mini-galeria {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 8px;
+    max-width: 220px;
+}
+
+.mini-galeria img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+}
+
+.lista-arquivos {
+    list-style: none;
+}
+
+.lista-arquivos li {
+    display: flex;
+    justify-content: space-between; 
+    padding: 8px 0;
+    border-bottom: 1px solid #333;
+    font-size: 0.85rem;
+}
+
+.lista-arquivos .qtd {
+    color: #666;
+}
+
+
+.lista-contatos {
+    list-style: none;
+}
+
+.lista-contatos li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.lista-contatos .icone {
+    color: #fff;
+    font-size: 1rem;
+    margin-top: 2px;
+}
+
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 30px;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.tw {
+    content: url("/twitter.png");
+}
+
+.fc {
+    content: url("/facebook-app-symbol.png");
+}
+
+.is {
+    content: url("/instagram.png");
+}

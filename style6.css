@@ -1,0 +1,375 @@
+/* --- RESETS E CONFIGURAÇÕES GERAIS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+.container-principal {
+    display: flex;
+    width: 100%;
+}
+
+/* --- SIDEBAR FIXA PADRONIZADA --- */
+.sidebar {
+    width: 25%;
+    height: 100vh;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    background-color: #fafafa;
+    border-right: 1px solid #eeeeee;
+    padding: 50px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.perfil-topo {
+    text-align: center;
+}
+
+.foto-perfil img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    background-color: #eee;
+}
+
+.perfil-topo h2 {
+    font-size: 18px;
+    color: #000000;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.menu-navegacao {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    gap: 18px;
+}
+
+.menu-navegacao a {
+    text-decoration: none;
+    color: #999999;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.menu-navegacao a:hover, 
+.menu-navegacao a.active {
+    color: #000000;
+}
+
+.newsletter {
+    width: 100%;
+}
+
+.newsletter label {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #000000;
+    text-align: center;
+}
+
+.input-grupo {
+    display: flex;
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 6px;
+}
+
+.input-grupo input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 13px;
+    width: 100%;
+    color: #444444;
+}
+
+.input-grupo button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #999999;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.input-grupo button:hover {
+    color: #000000;
+}
+
+/* --- BLOCO DE CONTEÚDO PRINCIPAL --- */
+.main-content {
+    width: 75%;
+    margin-left: 25%; /* Compensa a largura da barra lateral fixa */
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- CABEÇALHO DE CONTATO --- */
+.contact-header {
+    background-color: #d2b49c;
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.contact-header .breadcrumbs {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: rgba(0, 0, 0, 0.4);
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.contact-header h1 {
+    font-size: 32px;
+    color: #000000;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* --- SEÇÃO DE CARTÕES DE INFORMAÇÃO --- */
+.contact-info-section {
+    background-color: #fff;
+    padding: 80px 60px 40px 60px;
+}
+
+.contact-info-section h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 40px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    background-color: #fafafa;
+    padding: 25px 20px;
+    border-radius: 4px;
+    border: 1px solid #f0f0f0;
+}
+
+.info-card .card-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.info-card .card-value {
+    font-size: 13px;
+    color: #888888;
+    line-height: 1.6;
+}
+
+.info-card .card-value a {
+    color: #b19361;
+    text-decoration: none;
+}
+
+/* --- CONTAINER DO FORMULÁRIO E MAPA --- */
+.contact-form-section {
+    background-color: #fff;
+    padding: 0 60px 80px 60px;
+}
+
+.form-map-container {
+    display: flex;
+    gap: 40px;
+    align-items: stretch;
+}
+
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #e6e6e6;
+    background-color: #fafafa;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #b19361;
+}
+
+.btn-send {
+    align-self: flex-start;
+    padding: 15px 35px;
+    background-color: #d2b49c;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-send:hover {
+    background-color: #c4a187;
+}
+
+/* --- MOCKUP DO GOOGLE MAPS --- */
+.map-mockup {
+    flex: 1;
+    background-color: #e5e3df;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.map-error-content {
+    max-width: 360px;
+}
+
+.map-error-icon {
+    font-size: 32px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.map-mockup h3 {
+    font-size: 18px;
+    color: #222;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.map-mockup p {
+    font-size: 12px;
+    color: #555;
+    line-height: 1.5;
+    font-family: Arial, sans-serif;
+}
+
+/* --- ESTILIZAÇÃO DO RODAPÉ PADRONIZADO --- */
+.footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 80px 60px 40px 60px;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+}
+
+.footer h4 {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 260px;
+}
+
+.fotos img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.lista-arquivos, .lista-contatos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-arquivos li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #999999;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 8px;
+}
+
+.lista-arquivos .qtd {
+    color: #d2b49c; 
+}
+
+.lista-contatos li {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #999999;
+}
+
+.icone-contato {
+    color: #d2b49c;
+    margin-top: 4px;
+}
+
+.lista-contatos p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 40px;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #666666;
+}
+
+.copyright i {
+    color: #d2b49c;
+}

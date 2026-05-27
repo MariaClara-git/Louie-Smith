@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Louie Smith - Contact</title>
+    <link rel="stylesheet" href="style6.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container-principal">
+
+        <aside class="sidebar">
+            <div class="perfil-topo">
+                <div class="foto-perfil">
+                    <img src="author.jpg" alt="Louie Smith">
+                </div>
+                <h2>Louie Smith</h2>
+            </div>
+            
+            <nav class="menu-navegacao">
+                <a href="index.html">Home</a>
+                <a href="index2.html">Collection</a>
+                <a href="index3.html">About Me</a>
+                <a href="index4.html">My Services</a>
+                <a href="index5.html">Blog</a>
+                <a href="index6.html" class="active">Contact</a>
+            </nav>
+
+            <div class="newsletter">
+                <label for="email">Newsletter</label>
+                <div class="input-grupo">
+                    <input type="email" id="email" placeholder="Enter Email Address">
+                    <button type="submit">&#10148;</button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="contact-header">
+                <div class="breadcrumbs">HOME / CONTACT</div>
+                <h1>Contact</h1>
+            </header>
+
+            <section class="contact-info-section">
+                <h2>Contact Information</h2>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <p class="card-label">Address:</p>
+                        <p class="card-value">198 West 21th Street, Suite 721 New York NY 10016</p>
+                    </div>
+
+                    <div class="info-card">
+                        <p class="card-label">Phone:</p>
+                        <p class="card-value"><a href="tel:+1235235598">+ 1235 2355 98</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <p class="card-label">Email:</p>
+                        <p class="card-value"><a href="mailto:info@yoursite.com">info@yoursite.com</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <p class="card-label">Website:</p>
+                        <p class="card-value"><a href="#" target="_blank">yoursite.com</a></p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <div class="form-map-container">
+                    
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="7" placeholder="Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-send">Send Message</button>
+                    </form>
+
+                    <div class="map-mockup">
+                        <div class="map-error-content">
+                            <i class="fa-solid fa-triangle-exclamation map-error-icon"></i>
+                            <h3>Oops! Something went wrong.</h3>
+                            <p>This page didn't load Google Maps correctly. See the JavaScript console for technical details.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="footer-box">
+                    <h4>RECENT PHOTOS</h4>
+                    <div class="fotos">
+                        <img src="image_1.jpg" alt="Mini 1">
+                        <img src="image_2.jpg" alt="Mini 2">
+                        <img src="image_3.jpg" alt="Mini 3">
+                        <img src="image_4.jpg" alt="Mini 4">
+                        <img src="image_5.jpg" alt="Mini 5">
+                        <img src="image_6.jpg" alt="Mini 6">
+                    </div>
+                </div>
+
+                <div class="footer-box">
+                    <h4>ARCHIVES</h4>
+                    <ul class="lista-arquivos">
+                        <li><span>November 2018</span> <span class="qtd">(105)</span></li>
+                        <li><span>October 2018</span> <span class="qtd">(212)</span></li>
+                        <li><span>September 2018</span> <span class="qtd">(150)</span></li>
+                        <li><span>August 2018</span> <span class="qtd">(100)</span></li>
+                        <li><span>July 2018</span> <span class="qtd">(200)</span></li>
+                    </ul>
+                </div>
+
+                <div class="footer-box">
+                    <h4>HAVE A QUESTIONS?</h4>
+                    <ul class="lista-contatos">
+                        <li>
+                            <i class="fa-solid fa-location-dot icone-contato"></i> 
+                            <p>203 Fake St. Mountain View, San Francisco, California, USA</p>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone icone-contato"></i> 
+                            <p>+2 392 3929 210</p>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope icone-contato"></i> 
+                            <p>info@yourdomain.com</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="copyright">
+                    <p>Copyright &copy;2026 All rights reserved | This template is made with <i class="fa-solid fa-heart"></i> by Colorlib</p>
+                </div>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
